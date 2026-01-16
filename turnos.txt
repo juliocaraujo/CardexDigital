@@ -1,0 +1,4 @@
+Matutino (06:00 - 12:00)
+Intermedio (12:00 - 18:00)
+Vespertino (18:00 - 00:00)
+Nocturno (00:00 - 06:00)
